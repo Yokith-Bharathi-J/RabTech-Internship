@@ -1,16 +1,78 @@
-# React + Vite
+# Dynamic JavaScript DOM Logic & RESTful API Client
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
 
-Currently, two official plugins are available:
+The Dynamic JavaScript DOM Logic & RESTful API Client is a web application that fetches posts from a REST API and dynamically displays them using JavaScript DOM manipulation.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Users can search, filter, and sort posts. The application also uses Local Storage to remember user preferences and cache API data.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Fetches 100 posts from JSONPlaceholder REST API.
+- Dynamically displays posts using JavaScript DOM manipulation.
+- Search posts by title and description.
+- Filter posts by user category.
+- Sort posts alphabetically (A-Z and Z-A).
+- Saves user preferences using Local Storage.
+- Caches API responses for offline/error fallback.
+- Displays loading skeletons while fetching data.
+- Handles API errors with a retry option.
+- Responsive user interface.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Fetch API
+- REST API
+- Local Storage
+- JSONPlaceholder API
+- Visual Studio Code
+- Live Server
+
+## Project Structure
+
+```text
+Dynamic-JavaScript-API-Client/
+│
+├── index.html
+├── style.css
+├── README.md
+│
+└── js/
+    ├── api.js
+    └── app.js
+```
+
+## API Used
+
+JSONPlaceholder REST API:
+
+https://jsonplaceholder.typicode.com/posts
+
+## How to Run the Project
+
+1. Clone or download this repository.
+2. Open the project folder in Visual Studio Code.
+3. Install the Live Server extension if it is not already installed.
+4. Right-click `index.html`.
+5. Select **Open with Live Server**.
+6. The application will open in your browser.
+
+## Application Testing
+
+The following functionalities were tested:
+
+- API data fetching
+- Dynamic post rendering
+- Search functionality
+- Category filtering
+- Alphabetical sorting
+- Local Storage preference persistence
+- API error handling
+- Cached data loading
+
+## Conclusion
+
+This project demonstrates practical knowledge of JavaScript, asynchronous API communication, DOM manipulation, event handling, Local Storage, and responsive web design.
